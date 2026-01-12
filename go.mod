@@ -8,8 +8,3 @@ require (
 	gopkg.in/yaml.v3 v3.0.1
 )
 
-replace (
-	github.com/go-anyway/framework-log => ../log
-	github.com/go-anyway/framework-ratelimit => ../../optional/ratelimit
-	github.com/go-anyway/framework-trace => ../../optional/trace
-)
